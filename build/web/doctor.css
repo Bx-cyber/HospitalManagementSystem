@@ -1,0 +1,64 @@
+/*
+Click nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-default.txt to change this license
+Click nbfs://nbhost/SystemFileSystem/Templates/JSP_Servlet/CascadeStyleSheet.css to edit this template
+*/
+/* 
+    Created on : 8 Aug 2025, 8:04:39 pm
+    Author     : Bx
+*/
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+html,
+body {
+  width: 100%;
+  height: 100%;
+}
+
+.contain {
+  padding: 0 20px;
+}
+
+.active-page {
+  color: #007bff !important;
+  font-weight: bold;
+}
+
+.navbar .nav-link:hover {
+  color: #034ff2 !important;
+  border-radius: 5px;
+  transform: scale(1.1);
+}
+
+.hero-section {
+  background: linear-gradient(to right, #73c8a9, #373b44);
+  color: white;
+  padding: 200px 0;
+  text-align: center;
+}
+
+.newsletter {
+  background: linear-gradient(to right, #3c40c6, #63cdda);
+  color: white;
+  padding: 60px 0;
+  text-align: center;
+}
+
+footer {
+  background-color: #2f3542;
+  color: #ccc;
+  padding: 40px 0;
+}
+
+footer a {
+  color: #ccc;
+  text-decoration: none;
+}
+
+footer a:hover {
+  text-decoration: underline;
+}
+

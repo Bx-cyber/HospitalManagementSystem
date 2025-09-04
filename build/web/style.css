@@ -1,0 +1,124 @@
+/*
+Click nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-default.txt to change this license
+Click nbfs://nbhost/SystemFileSystem/Templates/JSP_Servlet/CascadeStyleSheet.css to edit this template
+*/
+/* 
+    Created on : 7 Aug 2025, 6:06:43 pm
+    Author     : Bx
+*/
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Roboto', sans-serif;
+  background: linear-gradient(to bottom, #d6408c, #264b9b);
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.container {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.login-box {
+  background-color: white;
+  padding: 40px 30px;
+  border-radius: 5px;
+  width: 350px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+}
+
+.login-box h2 {
+  color: #007bff;
+  margin-bottom: 30px;
+  font-size: 20px;
+}
+
+.input-box {
+  position: relative;
+  margin-bottom: 20px;
+  
+}
+
+.input-box i {
+  position: absolute;
+  left: 12px;
+  top: 15px;
+  
+}
+
+.input-box input{
+  width: 100%;
+  padding: 12px 12px 12px 40px;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  font-size: 14px;
+  background-color: #c4c1c1;
+}
+
+.login-btn {
+  background-color: #007bff;
+  border: none;
+  color: white;
+  padding: 12px;
+  width: 100%;
+  border-radius: 4px;
+  font-weight: bold;
+  cursor: pointer;
+  margin-top: 10px;
+}
+
+.signin-btn {
+  background-color: #007bff;
+  border: none;
+  color: white;
+  padding: 12px;
+  width: 100%;
+  border-radius: 2px;
+  font-weight: bold;
+  cursor: pointer;
+  margin-top: 10px;
+}
+
+.login-btn:hover {
+  background-color: #0056b3;
+}
+
+.signin-btn:hover {
+  background-color: #0056b3;
+}
+.login-link {
+  margin-top: 15px;
+  font-size: 14px;
+}
+
+.signup-link {
+  margin-top: 15px;
+  font-size: 14px;
+}
+
+.login-link a {
+  color: #007bff;
+  text-decoration: none;
+}
+
+.signup-link a {
+  color: #007bff;
+  text-decoration: none;
+}
+
+.login-link a:hover {
+  text-decoration: underline;
+}
+
+.signup-link a:hover {
+  text-decoration: underline;
+}

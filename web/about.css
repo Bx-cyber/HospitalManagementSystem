@@ -1,0 +1,109 @@
+/*
+Click nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-default.txt to change this license
+Click nbfs://nbhost/SystemFileSystem/Templates/JSP_Servlet/CascadeStyleSheet.css to edit this template
+*/
+/* 
+    Created on : 8 Aug 2025, 7:58:29 pm
+    Author     : Bx
+*/
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+html,
+body {
+  width: 100%;
+  height: 100%;
+}
+
+.contain {
+  padding: 0 20px;
+}
+
+.active-page {
+  color: #007bff !important;         /* Primary blue text */
+  font-weight: bold;
+}
+
+.navbar .nav-link:hover {
+  color: #034ff2 !important;
+  border-radius: 5px;
+  transform: scale(1.1);
+}
+
+.hero-section {
+  background: linear-gradient(to right, #73c8a9, #373b44);
+  color: white;
+  padding: 200px 0;
+  text-align: center;
+}
+
+.hero-section h1 {
+  font-size: 3rem;
+  font-weight: bold;
+}
+
+.section-content {
+  padding: 60px 20px;
+}
+
+.section-content img {
+  border-radius: 10px;
+  max-width: 100%;
+}
+
+.btn-circle {
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  font-size: 18px;
+  text-align: center;
+  padding: 10px 0;
+}
+
+.carousel-item img {
+  height: 400px;
+  object-fit: cover;
+  background-color: #e9ecef; /* Light gray background instead of white flash */
+}
+
+.card img {
+  object-fit: cover;
+  height: 250px;
+}
+
+.fun-facts {
+  background-image: url(https://media.istockphoto.com/id/1264822057/photo/disease-research.jpg?s=612x612&w=0&k=20&c=SNlKDSwgNZRUJO3x3BTrrv5QEtIquK3klbOaZ8W2Pnw=);
+  background-repeat: no-repeat;
+  background-size: cover;
+  height: 500px;
+  color: rgb(16, 16, 16);
+  padding: 100px 0;
+  text-align: center;
+}
+
+.newsletter {
+  background: linear-gradient(to right, #3c40c6, #63cdda);
+  color: white;
+  padding: 60px 0;
+  text-align: center;
+}
+
+footer {
+  background-color: #2f3542;
+  color: #ccc;
+  padding: 40px 0;
+}
+
+footer a {
+  color: #ccc;
+  text-decoration: none;
+}
+
+footer a:hover {
+  text-decoration: underline;
+}
+
+

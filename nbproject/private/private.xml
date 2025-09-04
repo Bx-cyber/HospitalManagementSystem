@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project-private xmlns="http://www.netbeans.org/ns/project-private/1">
+    <editor-bookmarks xmlns="http://www.netbeans.org/ns/editor-bookmarks/2" lastBookmarkId="0"/>
+    <open-files xmlns="http://www.netbeans.org/ns/projectui-open-files/2">
+        <group>
+            <file>file:/Users/Bx/NetBeansProjects/Hospital%20Management%20System/web/admindashboard.jsp</file>
+            <file>file:/Users/Bx/NetBeansProjects/Hospital%20Management%20System/web/doctorDetails.jsp</file>
+            <file>file:/Users/Bx/NetBeansProjects/Hospital%20Management%20System/web/adminDetails.jsp</file>
+            <file>file:/Users/Bx/NetBeansProjects/Hospital%20Management%20System/web/viewAppointment.jsp</file>
+            <file>file:/Users/Bx/NetBeansProjects/Hospital%20Management%20System/web/addDoctor.jsp</file>
+            <file>file:/Users/Bx/NetBeansProjects/Hospital%20Management%20System/web/viewProfile.jsp</file>
+            <file>file:/Users/Bx/NetBeansProjects/Hospital%20Management%20System/src/java/com/db/DBConnect.java</file>
+            <file>file:/Users/Bx/NetBeansProjects/Hospital%20Management%20System/src/java/com/dao/AppointDao.java</file>
+            <file>file:/Users/Bx/NetBeansProjects/Hospital%20Management%20System/src/java/com/entity/Admin.java</file>
+        </group>
+    </open-files>
+</project-private>

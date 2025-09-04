@@ -1,0 +1,1 @@
+The Hospital Management System (HMS) is a web-based application designed to streamline and automate the day-to-day operations of a hospital. It provides a centralized platform for managing patient records, doctor details, appointments, departments, and other healthcare-related information
